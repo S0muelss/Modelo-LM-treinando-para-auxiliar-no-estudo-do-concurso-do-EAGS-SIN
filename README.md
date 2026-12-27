@@ -108,4 +108,4 @@ Caderno no Gemini Notebook (antigo NotebookLM) para auxiliar os estudos de candi
 
 ## Link do notebook
 
-_[colar o link compartilhado]_
+https://notebooklm.link.google/5sPLZ0EesIv2
